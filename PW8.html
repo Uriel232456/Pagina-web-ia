@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Directorio Completo de IA </title>
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #eef4f7; 
+        }
+        h1 {
+            color: #1a5276;
+            text-align: center;
+            border-bottom: 2px solid #aebcbf;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2e86c1;
+            margin-top: 0;
+        }
+        .ai-category {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #d4e6f1;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .ai-item {
+            margin-bottom: 15px;
+            padding: 10px;
+            border-left: 4px solid #5dade2; 
+            background-color: #f8f9fa;
+            border-radius: 4px;
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center;
+        }
+        .ai-name-button {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        button {
+            background-color: #2874a6;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            text-align: center;
+            font-size: 13px;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #1f618d;
+        }
+
+        .info-oculta {
+            display: none; 
+            margin-top: 8px;
+            padding: 10px;
+            background-color: #d6eaf8;
+            border-radius: 4px;
+            font-size: 0.9em;
+            width: 100%; 
+        }
+        .ai-content {
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Directorio de Aplicaciones de Inteligencia Artificial</h1>
+
+    <div class="ai-category">
+        <h2>1. Chatbots</h2>
+        <div class="ai-content">
+            <div class="ai-item">
+                <strong>ChatGPT</strong>
+                <button onclick="mostrarInfo('chatgpt-info')">Ver Info</button>
+            </div>
+            <p id="chatgpt-info" class="info-oculta">Modelo de lenguaje desarrollado por OpenAI, excelente para conversaciones y generación de contenido diverso.</p>
+            
+            <div class="ai-item">
+                <strong>Gémini</strong>
+                <button onclick="mostrarInfo('gemini-info')">Ver Info</button>
+            </div>
+            <p id="gemini-info" class="info-oculta">Familia de modelos de IA de Google, diseñada para ser multimodal y muy capaz en diversas tareas y razonamiento.</p>
+
+            <div class="ai-item">
+                <strong>Claude</strong>
+                <button onclick="mostrarInfo('claude-info')">Ver Info</button>
+            </div>
+            <p id="claude-info" class="info-oculta">Desarrollado por Anthropic, enfocado en ser un asistente útil, inofensivo y honesto en sus respuestas.</p>
+        </div>
+    </div>
+
+    <div class="ai-category">
+        <h2> 2. Herramientas de Búsqueda de IA</h2>
+        <div class="ai-content">
+            <div class="ai-item">
+                <strong>Perplexity</strong>
+                <button onclick="mostrarInfo('perplexity-info')">Ver Info</button>
+            </div>
+            <p id="perplexity-info" class="info-oculta">Motor de respuestas que utiliza IA para generar resúmenes y citar fuentes de información de la web.</p>
+            
+            <div class="ai-item">
+                <strong>Google (Búsqueda)</strong>
+                <button onclick="mostrarInfo('google-info')">Ver Info</button>
+            </div>
+            <p id="google-info" class="info-oculta">Incorpora IA y aprendizaje automático para mejorar la relevancia de los resultados y entender consultas complejas (Search Generative Experience).</p>
+
+            <div class="ai-item">
+                <strong>Bing</strong>
+                <button onclick="mostrarInfo('bing-info')">Ver Info</button>
+            </div>
+            <p id="bing-info" class="info-oculta">Integrado con Copilot (IA de Microsoft) para ofrecer respuestas conversacionales y generativas directamente en los resultados.</p>
+        </div>
+    </div>
+
+    <div class="ai-category">
+        <h2> 3. Asistentes de IA</h2>
+        <div class="ai-content">
+            <div class="ai-item">
+                <strong>Alexa</strong>
+                <button onclick="mostrarInfo('alexa-info')">Ver Info</button>
+            </div>
+            <p id="alexa-info" class="info-oculta">Asistente virtual de Amazon que utiliza procesamiento de lenguaje natural para controlar dispositivos inteligentes, reproducir música y responder preguntas.</p>
+
+            <div class="ai-item">
+                <strong>Asistente de Google</strong>
+                <button onclick="mostrarInfo('asistentegoogle-info')">Ver Info</button>
+            </div>
+            <p id="asistentegoogle-info" class="info-oculta">Asistente de voz en dispositivos Android y Google Home, capaz de gestionar tareas, calendarios y realizar búsquedas de forma contextual.</p>
+
+            <div class="ai-item">
+                <strong>Siri</strong>
+                <button onclick="mostrarInfo('siri-info')">Ver Info</button>
+            </div>
+            <p id="siri-info" class="info-oculta">Asistente virtual de Apple integrado en iOS, macOS y otros dispositivos, que usa IA para entender comandos de voz y realizar acciones.</p>
+        </div>
+    </div>
+    
+    <div class="ai-category">
+        <h2> 4. IA para la Salud y el Bienestar</h2>
+        <div class="ai-content">
+            <div class="ai-item">
+                <strong>Calm</strong>
+                <button onclick="mostrarInfo('calm-info')">Ver Info</button>
+            </div>
+            <p id="calm-info" class="info-oculta">Utiliza IA para personalizar sesiones de meditación, historias para dormir y ejercicios de respiración basados en las preferencias del usuario.</p>
+            
+            <div class="ai-item">
+                <strong>FitnessAI</strong>
+                <button onclick="mostrarInfo('fitnessai-info')">Ver Info</button>
+            </div>
+            <p id="fitnessai-info" class="info-oculta">Genera planes de entrenamiento personalizados, ajustando el peso, las repeticiones y la intensidad con base en el progreso y los objetivos del usuario.</p>
+
+            <div class="ai-item">
+                <strong>Woebot Health</strong>
+                <button onclick="mostrarInfo('woebot-info')">Ver Info</button>
+            </div>
+            <p id="woebot-info" class="info-oculta">Un chatbot terapéutico que utiliza Terapia Cognitivo-Conductual (TCC) para ofrecer apoyo en salud mental y seguimiento emocional.</p>
+        </div>
+    </div>
+
+    <div class="ai-category">
+        <h2>5. Generadores de Imágenes</h2>
+        <div class="ai-content">
+            <div class="ai-item">
+                <strong>Dall-E 3</strong>
+                <button onclick="mostrarInfo('dalle-info')">Ver Info</button>
+            </div>
+            <p id="dalle-info" class="info-oculta">Modelo de IA de OpenAI que crea imágenes realistas y artísticas de alta calidad a partir de descripciones de texto (prompts).</p>
+            
+            <div class="ai-item">
+                <strong>Adobe Firefly</strong>
+                <button onclick="mostrarInfo('firefly-info')">Ver Info</button>
+            </div>
+            <p id="firefly-info" class="info-oculta">IA generativa de Adobe enfocada en la creación de imágenes y efectos de texto, garantizando un uso ético y legal en entornos profesionales.</p>
+
+            <div class="ai-item">
+                <strong>Midjourney</strong>
+                <button onclick="mostrarInfo('midjourney-info')">Ver Info</button>
+            </div>
+            <p id="midjourney-info" class="info-oculta">Servicio de generación de imágenes conocido por su capacidad para crear arte digital de estilo altamente estético y surrealista.</p>
+        </div>
+    </div>
+
+    <div class="ai-category">
+        <h2>6. Aplicaciones Educativas de IA</h2>
+        <div class="ai-content">
+            <div class="ai-item">
+                <strong>Khan Academy (Khanmigo)</strong>
+                <button onclick="mostrarInfo('khanmigo-info')">Ver Info</button>
+            </div>
+            <p id="khanmigo-info" class="info-oculta">Tutor basado en IA que ayuda a los estudiantes a resolver problemas, comprender conceptos y practicar habilidades académicas.</p>
+            
+            <div class="ai-item">
+                <strong>Duolingo</strong>
+                <button onclick="mostrarInfo('duolingo-info')">Ver Info</button>
+            </div>
+            <p id="duolingo-info" class="info-oculta">Utiliza IA para personalizar las lecciones de idiomas, adaptar la dificultad y ofrecer retroalimentación en tiempo real para mejorar la retención.</p>
+
+            <div class="ai-item">
+                <strong>Socratic</strong>
+                <button onclick="mostrarInfo('socratic-info')">Ver Info</button>
+            </div>
+            <p id="socratic-info" class="info-oculta">Una aplicación de Google que utiliza IA para ofrecer explicaciones detalladas, vídeos y pasos para resolver problemas complejos de diversas materias.</p>
+        </div>
+    </div>
+
+    <div class="ai-category">
+        <h2>7. Aplicaciones Financieras de IA</h2>
+        <div class="ai-content">
+            <div class="ai-item">
+                <strong>Ally Financial</strong>
+                <button onclick="mostrarInfo('ally-info')">Ver Info</button>
+            </div>
+            <p id="ally-info" class="info-oculta">Utiliza chatbots de IA para servicio al cliente y aprendizaje automático para detectar fraudes y personalizar ofertas financieras.</p>
+            
+            <div class="ai-item">
+                <strong>Cleo</strong>
+                <button onclick="mostrarInfo('cleo-info')">Ver Info</button>
+            </div>
+            <p id="cleo-info" class="info-oculta">Un asistente financiero conversacional (chatbot) que ayuda a los usuarios a presupuestar, ahorrar y analizar sus hábitos de gasto.</p>
+
+            <div class="ai-item">
+                <strong>Fyle</strong>
+                <button onclick="mostrarInfo('fyle-info')">Ver Info</button>
+            </div>
+            <p id="fyle-info" class="info-oculta">Una plataforma de gestión de gastos que utiliza IA para extraer datos automáticamente de recibos y tarjetas de crédito, simplificando la contabilidad.</p>
+        </div>
+    </div>
+
+    <div class="ai-category">
+        <h2>8. Transcriptores de Audio</h2>
+        <div class="ai-content">
+            <div class="ai-item">
+                <strong>Grabadora de Google</strong>
+                <button onclick="mostrarInfo('grabadora-info')">Ver Info</button>
+            </div>
+            <p id="grabadora-info" class="info-oculta">Aplicación móvil que utiliza IA para transcribir grabaciones de voz en tiempo real y permitir búsquedas dentro del audio.</p>
+            
+            <div class="ai-item">
+                <strong>Nutria.ai (Otter.ai)</strong>
+                <button onclick="mostrarInfo('nutria-info')">Ver Info</button>
+            </div>
+            <p id="nutria-info" class="info-oculta">Un servicio de transcripción que utiliza modelos avanzados de IA para identificar a los hablantes y resumir reuniones automáticamente.</p>
+
+            <div class="ai-item">
+                <strong>Trint</strong>
+                <button onclick="mostrarInfo('trint-info')">Ver Info</button>
+            </div>
+            <p id="trint-info" class="info-oculta">Plataforma de IA que transforma archivos de audio y vídeo en transcripciones editables y permite buscar y compartir contenido multimedia.</p>
+        </div>
+    </div>
+
+    <div class="ai-category">
+        <h2> 9. Aplicaciones de Navegación con IA</h2>
+        <div class="ai-content">
+            <div class="ai-item">
+                <strong>Google Maps</strong>
+                <button onclick="mostrarInfo('gmaps-info')">Ver Info</button>
+            </div>
+            <p id="gmaps-info" class="info-oculta">Utiliza IA para predecir el tráfico, sugerir rutas óptimas en tiempo real y ofrecer vistas inmersivas de los lugares.</p>
+            
+            <div class="ai-item">
+                <strong>Waze</strong>
+                <button onclick="mostrarInfo('waze-info')">Ver Info</button>
+            </div>
+            <p id="waze-info" class="info-oculta">Emplea datos en tiempo real de los usuarios y algoritmos de IA para evitar atascos y peligros, recalculando rutas constantemente.</p>
+
+            <div class="ai-item">
+                <strong>HERE WeGo</strong>
+                <button onclick="mostrarInfo('herewego-info')">Ver Info</button>
+            </div>
+            <p id="herewego-info" class="info-oculta">Ofrece navegación e información de tráfico en tiempo real, utilizando IA para planificar viajes multimodales eficientes.</p>
+        </div>
+    </div>
+
+    <div class="ai-category">
+        <h2> 10. Asistentes de Escritura de IA</h2>
+        <div class="ai-content">
+            <div class="ai-item">
+                <strong>Grammarly</strong>
+                <button onclick="mostrarInfo('grammarly-info')">Ver Info</button>
+            </div>
+            <p id="grammarly-info" class="info-oculta">Utiliza IA para verificar la gramática, ortografía y puntuación, además de sugerir mejoras de estilo, tono y claridad.</p>
+            
+            <div class="ai-item">
+                <strong>Jasper</strong>
+                <button onclick="mostrarInfo('jasper-info')">Ver Info</button>
+            </div>
+            <p id="jasper-info" class="info-oculta">Herramienta de contenido de IA generativa que ayuda a redactar artículos de blog, copys de marketing y textos publicitarios rápidamente.</p>
+
+            <div class="ai-item">
+                <strong>Writer</strong>
+                <button onclick="mostrarInfo('writer-info')">Ver Info</button>
+            </div>
+            <p id="writer-info" class="info-oculta">Plataforma de IA que ayuda a las empresas a mantener la coherencia de la marca en todo el contenido escrito, ofreciendo plantillas y correcciones personalizadas.</p>
+        </div>
+    </div>
+
+    <script>
+        // Función JavaScript para mostrar/ocultar información
+        function mostrarInfo(idElemento) {
+            // Obtener el elemento por su ID
+            var elemento = document.getElementById(idElemento);
+            
+            // Si el elemento está visible (display: block), lo oculta (display: none)
+            if (elemento.style.display === "block") {
+                elemento.style.display = "none";
+            } else {
+                // Si está oculto, lo muestra
+                elemento.style.display = "block";
+            }
+        }
+    </script>
+
+</body>
+</html>
